@@ -1,13 +1,15 @@
 package com.indivaragroup;
 
+import com.indivaragroup.activity.todo.ToDo;
+import com.indivaragroup.activity.todo.model.*;
 import com.indivaragroup.house.floor.logic.CeramicCheck;
 import com.indivaragroup.movie.jav.dto.JavPlaylistDTO;
 import com.indivaragroup.movie.jav.logic.JavPlaylist;
 import com.indivaragroup.registration.identify.CalculationRegistrationIdentify;
 import com.indivaragroup.type.data.array.TypeDataArray;
+import com.indivaragroup.students.grading.StudentsGradingPredicate;
 import com.indivaragroup.type.data.conversion.DataTypeConversion;
 import com.indivaragroup.type.data.primitive.CharacterDataType;
-import com.indivaragroup.students.grading.StudentsGradingPredicate;
 import com.indivaragroup.type.data.primitive.TypeDataNonPrimitive;
 
 import java.util.ArrayList;
@@ -89,6 +91,7 @@ public class Main {
         }
     }
 
+
     public static void main(String[] args){
         System.out.println("============HELLO WORLD============");
         helloWord();
@@ -124,7 +127,8 @@ public class Main {
 
 //        8. To do
         System.out.println("============TODO============");
-
+        ToDo todolist = new ToDo();
+        todolist.start();
 
     }
 
